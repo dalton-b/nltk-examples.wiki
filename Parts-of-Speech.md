@@ -2,13 +2,13 @@
 |--------------|-----------|
 | CC | coordinating conjunction      |
 | CD      | cardinal digit  |
-| DT	determiner
-| EX	existential there (like: "there is" ... think of it like "there exists")
-| FW	foreign word
-| IN	preposition/subordinating conjunction
-| JJ	adjective	'big'
-| JJR	adjective, comparative	'bigger'
-| JJS	adjective, superlative	'biggest'
+| DT	|determiner
+| EX	|existential there (like: "there is" ... think of it like "there exists")
+| FW	|foreign word
+| IN	|preposition/subordinating conjunction
+| JJ	|adjective	'big'
+| JJR	|adjective, comparative	'bigger'
+| JJS	|adjective, superlative	'biggest'
 | LS	list marker	1)
 | MD	modal	could, will
 | NN	noun, singular 'desk'
